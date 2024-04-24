@@ -2,12 +2,25 @@
 
 ## AppBar
 
-- É uma barra de apresentação na parte superior das telas, que pode abrigar elementos como IconButton (um pequeno botão), Title (texto) ou BackgroundColor (estiliza a cor).
+- É uma barra de apresentação na parte superior das telas, que pode abrigar elementos que contribuem para um layout organizado.
 
- ### **Principais parâmetros utilizados no app** 
-- Scroll Direction
-- Center Property
-- Controller Property
+ ### **Principais propriedades utilizados no app** 
+- backgroundColor
+- title
+
+## BottomNavigationBar Class
+
+- Semelhante com a AppBar, a BottomNavigationBar fica localizada na parte inferior da tela, e é utilizada para a navegação entre diferentes telas. Também é possível estilizar alterando cores, fontes e entre outras propriedades.
+
+### **Principais propriedade utilizados no app** 
+- currentIndex
+- iconSize
+- selectedFontSize
+- unselectedFontSize
+- selectedItemColor
+- unselectedItemColor
+- selectedLabelStyle
+- onTap
 
 ## Column Class
 
