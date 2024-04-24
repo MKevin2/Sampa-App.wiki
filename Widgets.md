@@ -1,17 +1,17 @@
 # Widgets Utilizados
 
-## ListView
+## AppBar
 
-- Lista que permite a “rolagem” dos itens presentes nela, será utilizada, inicialmente, nas telas 2 e 3, permitindo visualizar as variadas informações presentes nas telas.
+- É uma barra de apresentação na parte superior das telas, que pode abrigar elementos como IconButton (um pequeno botão), Title (texto) ou BackgroundColor (estiliza a cor).
 
  ### **Principais parâmetros utilizados no app** 
 - Scroll Direction
 - Center Property
 - Controller Property
 
-## Row Class
+## Column Class
 
-- Linha que conterá os botões de navegação entre telas, será utilizada em todas a telas atuais
+- Classe que permite a expansão dos "filhos", elementos, por todo o espaço disponível verticalmente
 
  ### **Principais parâmetros utilizados no app** 
 - Children Property
@@ -27,6 +27,15 @@
 - Style Property
 - SelectionColor Property
 - TextAlign
+
+## ListView
+
+- Lista que permite a “rolagem” dos itens presentes nela, será utilizada, inicialmente, nas telas 2 e 3, permitindo visualizar as variadas informações presentes nas telas.
+
+ ### **Principais parâmetros utilizados no app** 
+- Scroll Direction
+- Center Property
+- Controller Property
 
 ## ElevatedButton Class
 
@@ -54,7 +63,7 @@
 - Height
 - Image
 
-- Será utilizada para a inserção de nossa logo nas telas atuais
+- Será utilizada para a inserção de nossa logo nas telas atuais, como também, o fundo em todas as telas.
   
 > *** 
 # Implementação nas Telas
