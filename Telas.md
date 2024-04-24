@@ -7,7 +7,7 @@ Protótipos de Baixa definição, que visam apenas mostrar as informações inic
 > ***
     
 ## **1. Tela Inicial: Home**  
-![Tela Home](https://github.com/MKevin2/Sampa-Lee/blob/main/telahome.png)  
+![Tela Home](https://github.com/MKevin2/Sampa-Lee/blob/main/telahomefinal.png)  
   
 ## **2. Segunda Tela: Culinária**  
 ![Tela Home](https://github.com/MKevin2/Sampa-Lee/blob/main/telaculinaria.png)
